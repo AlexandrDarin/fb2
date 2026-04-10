@@ -1,0 +1,598 @@
+/* ============================================
+   NOTES NOIR - ПРЕМИУМ ЧЕРНО-ЗОЛОТОЙ ДИЗАЙН
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0d0d0d 100%);
+    min-height: 100vh;
+    color: #e5e5e5;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* ============================================
+   ПЛАВАЮЩИЕ ЗОЛОТЫЕ НИТИ
+   ============================================ */
+
+.golden-thread {
+    position: fixed;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.6;
+}
+
+.thread-1 {
+    top: 10%;
+    left: -50px;
+    width: 200px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #ffd700, #ffb347, #ffd700, transparent);
+    animation: floatThread1 12s ease-in-out infinite;
+    filter: blur(1px);
+}
+
+.thread-2 {
+    bottom: 20%;
+    right: -50px;
+    width: 250px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #ffd700, #ffb347, #ffd700, transparent);
+    animation: floatThread2 15s ease-in-out infinite;
+    filter: blur(1px);
+}
+
+.thread-3 {
+    top: 50%;
+    left: 10%;
+    width: 150px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #ffd700, #ffb347, transparent);
+    animation: floatThread3 18s ease-in-out infinite;
+    filter: blur(2px);
+}
+
+.thread-4 {
+    bottom: 30%;
+    left: 20%;
+    width: 180px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #ffd700, #ffb347, #ffd700, transparent);
+    animation: floatThread4 14s ease-in-out infinite;
+    filter: blur(1px);
+}
+
+.thread-5 {
+    top: 70%;
+    right: 15%;
+    width: 220px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #ffd700, #ffb347, #ffd700, transparent);
+    animation: floatThread5 16s ease-in-out infinite;
+    filter: blur(1.5px);
+}
+
+.thread-6 {
+    top: 15%;
+    right: 20%;
+    width: 170px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #ffd700, #ffb347, transparent);
+    animation: floatThread6 20s ease-in-out infinite;
+    filter: blur(2px);
+}
+
+@keyframes floatThread1 {
+    0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.3; }
+    50% { transform: translateY(-30px) rotate(5deg); opacity: 0.8; }
+}
+
+@keyframes floatThread2 {
+    0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.4; }
+    50% { transform: translateY(40px) rotate(-3deg); opacity: 0.9; }
+}
+
+@keyframes floatThread3 {
+    0%, 100% { transform: translateX(0) translateY(0); opacity: 0.3; }
+    50% { transform: translateX(20px) translateY(-20px); opacity: 0.7; }
+}
+
+@keyframes floatThread4 {
+    0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.5; }
+    50% { transform: translateY(-25px) rotate(-4deg); opacity: 0.9; }
+}
+
+@keyframes floatThread5 {
+    0%, 100% { transform: translateX(0) translateY(0); opacity: 0.4; }
+    50% { transform: translateX(-15px) translateY(30px); opacity: 0.8; }
+}
+
+@keyframes floatThread6 {
+    0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.3; }
+    50% { transform: translateY(35px) rotate(6deg); opacity: 0.8; }
+}
+
+/* ============================================
+   ЗОЛОТЫЕ ИСКРЫ
+   ============================================ */
+
+.sparkle {
+    position: fixed;
+    width: 3px;
+    height: 3px;
+    background: #ffd700;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 2;
+    animation: sparkle 3s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+    0%, 100% { opacity: 0; transform: scale(0); }
+    50% { opacity: 1; transform: scale(1); box-shadow: 0 0 10px #ffd700; }
+}
+
+/* ============================================
+   HEADER & НАВИГАЦИЯ
+   ============================================ */
+
+header {
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 215, 0, 0.3);
+    padding: 1.5rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #ffd700 0%, #ffb347 50%, #ffd700 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.stats {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #ffd700;
+}
+
+.tabs {
+    display: flex;
+    gap: 1rem;
+    background: rgba(30, 30, 30, 0.8);
+    padding: 0.5rem;
+    border-radius: 60px;
+    max-width: 320px;
+    border: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.tab {
+    flex: 1;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    background: transparent;
+    border-radius: 60px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    color: #a0a0a0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.tab.active {
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+    color: white;
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
+}
+
+.tab:hover:not(.active) {
+    background: rgba(255, 215, 0, 0.1);
+    color: #ffd700;
+}
+
+/* ============================================
+   КОНТЕЙНЕР
+   ============================================ */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    position: relative;
+    z-index: 10;
+}
+
+/* ============================================
+   ПРЕМИУМ КАРТОЧКИ
+   ============================================ */
+
+.premium-card {
+    background: rgba(20, 20, 20, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 24px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.premium-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+    transition: left 0.6s ease;
+}
+
+.premium-card:hover::before {
+    left: 100%;
+}
+
+.premium-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 215, 0, 0.5);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 30px rgba(255, 215, 0, 0.1);
+}
+
+.card-title {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #ffd700;
+}
+
+/* ============================================
+   ПРЕМИУМ ИНПУТЫ
+   ============================================ */
+
+.premium-input {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    background: rgba(30, 30, 30, 0.9);
+    border: 2px solid rgba(255, 215, 0, 0.3);
+    border-radius: 16px;
+    font-size: 1rem;
+    transition: all 0.4s ease;
+    font-family: 'Poppins', sans-serif;
+    color: #e5e5e5;
+}
+
+.premium-input:focus {
+    outline: none;
+    border-color: #ff69b4;
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.3);
+    background: rgba(30, 30, 30, 1);
+}
+
+.premium-input::placeholder {
+    color: #666;
+}
+
+/* ============================================
+   РОЗОВЫЕ КНОПКИ С ЭФФЕКТАМИ
+   ============================================ */
+
+.btn-premium {
+    padding: 1rem 1.75rem;
+    border: none;
+    border-radius: 60px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-premium::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn-premium:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.btn-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 30px rgba(255, 105, 180, 0.6);
+    background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #ff69b4;
+    color: #ff69b4;
+}
+
+.btn-outline:hover {
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+    color: white;
+    border-color: transparent;
+}
+
+.btn-gold {
+    background: linear-gradient(135deg, #ffd700 0%, #ffb347 100%);
+    color: #1a1a1a;
+}
+
+/* ============================================
+   ЗАМЕТКИ
+   ============================================ */
+
+.note-item {
+    background: rgba(25, 25, 25, 0.9);
+    border-radius: 16px;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.note-item:hover {
+    border-color: #ff69b4;
+    transform: translateX(8px);
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.2);
+}
+
+.note-text {
+    flex: 1;
+    font-size: 1rem;
+    color: #e5e5e5;
+}
+
+.reminder-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #ffd700 0%, #ffb347 100%);
+    color: #1a1a1a;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    margin-left: 0.75rem;
+}
+
+.delete-btn {
+    background: rgba(255, 69, 58, 0.2);
+    border: none;
+    color: #ff6b6b;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+    background: #ff4444;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* ============================================
+   TOAST УВЕДОМЛЕНИЯ
+   ============================================ */
+
+.toast-notification {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: rgba(20, 20, 20, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 1.5rem;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    z-index: 1000;
+    animation: slideInRight 0.3s ease-out;
+    border-left: 4px solid #ffd700;
+    border-right: 1px solid rgba(255, 215, 0, 0.3);
+    color: #e5e5e5;
+}
+
+@keyframes slideInRight {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideOutRight {
+    from { transform: translateX(0); opacity: 1; }
+    to { transform: translateX(100%); opacity: 0; }
+}
+
+/* ============================================
+   СТАТУС ОНЛАЙН/ОФЛАЙН
+   ============================================ */
+
+.status-badge {
+    position: fixed;
+    bottom: 1rem;
+    left: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+.status-online {
+    background: rgba(16, 185, 129, 0.2);
+    border: 1px solid #10b981;
+    color: #10b981;
+}
+
+.status-offline {
+    background: rgba(239, 68, 68, 0.2);
+    border: 1px solid #ef4444;
+    color: #ef4444;
+}
+
+/* ============================================
+   ПУСТОЕ СОСТОЯНИЕ
+   ============================================ */
+
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: #666;
+}
+
+.empty-state i {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    color: #ffd700;
+    opacity: 0.5;
+}
+
+/* ============================================
+   ЭКСПОРТ КНОПКА
+   ============================================ */
+
+.export-btn {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ffd700 0%, #ffb347 100%);
+    color: #1a1a1a;
+    border: none;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.export-btn:hover {
+    transform: scale(1.1) rotate(360deg);
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.6);
+}
+
+/* ============================================
+   ПОИСК
+   ============================================ */
+
+.search-box {
+    position: relative;
+}
+
+.search-box i {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ffd700;
+    z-index: 2;
+}
+
+/* ============================================
+   ФИЛЬТРЫ
+   ============================================ */
+
+.filter-btn {
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    background: rgba(255, 215, 0, 0.2) !important;
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ
+   ============================================ */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+    
+    .logo h1 {
+        font-size: 1.25rem;
+    }
+    
+    .tabs {
+        max-width: 100%;
+    }
+    
+    .btn-premium {
+        padding: 0.75rem 1.25rem;
+    }
+}
+
+/* ============================================
+   СКРОЛЛБАР
+   ============================================ */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #ffd700 0%, #ffb347 100%);
+    border-radius: 10px;
+}
+
+/* ============================================
+   АНИМАЦИИ
+   ============================================ */
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); text-shadow: 0 0 10px #ff69b4; }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fadeInUp {
+    animation: fadeInUp 0.5s ease-out;
+}

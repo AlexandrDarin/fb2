@@ -1,0 +1,7 @@
+node_modules/
+npm-debug.log*
+.env
+certs/*.pem
+certs/*.key
+.DS_Store
+Thumbs.db

@@ -1,0 +1,151 @@
+/* ============================================
+   АДАПТИВНЫЙ ДИЗАЙН
+   ============================================ */
+
+/* Планшеты */
+@media (max-width: 992px) {
+    .container {
+        max-width: 96%;
+        padding: 1rem;
+    }
+    
+    .premium-card {
+        padding: 1.25rem;
+    }
+    
+    .btn-premium {
+        padding: 0.75rem 1.25rem;
+    }
+}
+
+/* Мобильные устройства */
+@media (max-width: 768px) {
+    header {
+        padding: 1rem;
+    }
+    
+    .logo h1 {
+        font-size: 1.1rem;
+    }
+    
+    .stats {
+        font-size: 0.75rem;
+    }
+    
+    .tabs {
+        gap: 0.5rem;
+        padding: 0.35rem;
+    }
+    
+    .tab {
+        padding: 0.5rem 1rem;
+        font-size: 0.875rem;
+    }
+    
+    .premium-card {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .card-title {
+        font-size: 1.1rem;
+    }
+    
+    .premium-input {
+        padding: 0.75rem 1rem;
+        font-size: 0.875rem;
+    }
+    
+    .btn-premium {
+        padding: 0.6rem 1rem;
+        font-size: 0.875rem;
+    }
+    
+    .note-item {
+        padding: 0.75rem;
+    }
+    
+    .note-text {
+        font-size: 0.875rem;
+    }
+    
+    .reminder-badge {
+        font-size: 0.6rem;
+        padding: 0.2rem 0.5rem;
+    }
+    
+    .toast-notification {
+        bottom: 1rem;
+        right: 1rem;
+        left: 1rem;
+        padding: 0.75rem 1rem;
+        font-size: 0.875rem;
+    }
+    
+    .status-badge {
+        bottom: 0.5rem;
+        left: 0.5rem;
+        padding: 0.35rem 0.75rem;
+        font-size: 0.7rem;
+    }
+    
+    .export-btn {
+        bottom: 0.5rem;
+        right: 0.5rem;
+        width: 40px;
+        height: 40px;
+    }
+    
+    .empty-state {
+        padding: 2rem;
+    }
+    
+    .empty-state i {
+        font-size: 3rem;
+    }
+}
+
+/* Маленькие телефоны */
+@media (max-width: 480px) {
+    .logo h1 {
+        font-size: 0.9rem;
+    }
+    
+    .tab {
+        padding: 0.4rem 0.75rem;
+        font-size: 0.75rem;
+    }
+    
+    .premium-card {
+        padding: 0.875rem;
+    }
+    
+    .btn-premium {
+        padding: 0.5rem 0.875rem;
+        font-size: 0.75rem;
+    }
+    
+    .note-item {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .delete-btn {
+        align-self: flex-end;
+    }
+}
+
+/* Ориентация ландшафт */
+@media (max-width: 768px) and (orientation: landscape) {
+    .container {
+        padding: 0.5rem;
+    }
+    
+    .premium-card {
+        margin-bottom: 0.5rem;
+    }
+    
+    #notes-list {
+        max-height: 300px !important;
+    }
+}

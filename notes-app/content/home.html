@@ -1,0 +1,81 @@
+<div class="home-content">
+    <!-- Поиск -->
+    <div class="premium-card search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" id="search-input" class="premium-input" 
+               style="padding-left: 2.5rem;" 
+               placeholder="Поиск заметок...">
+    </div>
+    
+    <!-- Быстрая заметка -->
+    <div class="premium-card">
+        <h3 style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+            <i class="fas fa-feather-alt" style="color: #ffd700;"></i>
+            <span style="color: #ffd700;">Быстрая заметка</span>
+        </h3>
+        <form id="note-form">
+            <div style="display: flex; gap: 1rem;">
+                <input type="text" id="note-input" class="premium-input" 
+                       placeholder="Что нужно сделать?" autocomplete="off">
+                <button type="submit" class="btn-premium">
+                    <i class="fas fa-plus"></i> Добавить
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Задача с напоминанием -->
+    <div class="premium-card">
+        <h3 style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+            <i class="fas fa-bell" style="color: #ffd700;"></i>
+            <span style="color: #ffd700;">Задача с напоминанием</span>
+        </h3>
+        <form id="reminder-form">
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                <input type="text" id="reminder-text" class="premium-input" 
+                       style="flex: 2;" placeholder="Название задачи">
+                <input type="datetime-local" id="reminder-time" class="premium-input" 
+                       style="flex: 1;">
+                <button type="submit" class="btn-premium" style="background: linear-gradient(135deg, #ffd700 0%, #ffb347 100%); color: #1a1a1a;">
+                    <i class="fas fa-calendar-plus"></i> Напомнить
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Список заметок -->
+    <div class="premium-card">
+        <h3 style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+            <i class="fas fa-list-ul" style="color: #ffd700;"></i>
+            <span style="color: #ffd700;">Мои заметки</span>
+            <span style="margin-left: auto; font-size: 0.875rem;" id="filter-buttons">
+                <button class="filter-btn" data-filter="all" style="background: #ff69b4; color: white; border: none; cursor: pointer; padding: 0.25rem 0.75rem; border-radius: 20px; margin: 0 0.25rem;">Все</button>
+                <button class="filter-btn" data-filter="reminders" style="background: none; border: 1px solid rgba(255, 215, 0, 0.3); cursor: pointer; padding: 0.25rem 0.75rem; border-radius: 20px; margin: 0 0.25rem; color: #a0a0a0;">С напоминанием</button>
+            </span>
+        </h3>
+        <div id="notes-list" style="max-height: 500px; overflow-y: auto;">
+        </div>
+        <div id="empty-state" class="empty-state" style="display: none;">
+            <i class="fas fa-crown"></i>
+            <p>У вас пока нет заметок</p>
+            <p style="font-size: 0.875rem; margin-top: 0.5rem;">Добавьте первую заметку выше ✨</p>
+        </div>
+    </div>
+    
+    <!-- Очистить все -->
+    <div style="text-align: center; margin-top: 1rem;">
+        <button id="clear-all-btn" class="btn-outline btn-premium">
+            <i class="fas fa-trash-alt"></i> Очистить все заметки
+        </button>
+    </div>
+    
+    <!-- Кнопка уведомлений -->
+    <div style="text-align: center; margin-top: 1rem;">
+        <button id="enable-push" class="btn-premium">
+            <i class="fas fa-bell"></i> Включить уведомления
+        </button>
+        <button id="disable-push" class="btn-outline btn-premium" style="display: none;">
+            <i class="fas fa-bell-slash"></i> Отключить уведомления
+        </button>
+    </div>
+</div>
